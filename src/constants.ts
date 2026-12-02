@@ -70,18 +70,6 @@ export const PLATFORMS = [
     type: "HealthTech",
     description: "Mental health decision support tool providing AI-powered diagnostic and treatment insights for practitioners.",
     link: "https://Nzwisiso-v5.lovable.app"
-  },
-  {
-    name: "StratedgeOS ERP",
-    type: "Enterprise Resource Planning",
-    description: "An all-in-one ERP delivering enterprise-grade functionality that unifies CRM, finance, HR, procurement, project operations, and analytics.",
-    link: "https://erp-os-project.lovable.app"
-  },
-  {
-    name: "LexAfrika AI",
-    type: "LegalTech",
-    description: "Legal intelligence tool turning statute, customary law and regional human-rights instruments into actionable, verifiable guidance for African citizens.",
-    link: "https://lexafrika-legal-ie.lovable.app"
   }
 ];
 

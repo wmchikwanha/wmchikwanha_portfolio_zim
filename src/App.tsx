@@ -165,7 +165,7 @@ export default function App() {
             <h2 className="font-serif text-3xl sm:text-4xl">Working prototypes, not slide decks.</h2>
             <p className="max-w-sm text-sm text-ink/60">Each one is live. Open it and try it.</p>
           </div>
-          <div className="mt-9 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-9 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {PLATFORMS.map((p) => (
               <motion.a {...fade} key={p.name} href={p.link} target="_blank" rel="noreferrer"
                 className="group flex flex-col rounded-2xl border border-ink/10 bg-white p-6 transition hover:-translate-y-1 hover:border-clay/40 hover:shadow-lg">
