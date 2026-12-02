@@ -41,6 +41,7 @@ const STORES = [
   ["Barnes & Noble", LINKS.barnesAndNoble],
   ["African Books Collective", LINKS.africanBooksCollective],
   ["Snapplify", LINKS.snapplifyStore],
+  ["Teach!", LINKS.teachaCourses],
 ];
 
 const EMAILS = ["wmchikwanha@gmail.com", "service@syllix-one.com"];

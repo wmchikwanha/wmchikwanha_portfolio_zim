@@ -33,7 +33,7 @@ export const LINKS = {
   snapplifyStore: "https://shop.snapplify.com/search?term=STRATEDGE",
   africanBooksCollective: "https://africanbookscollective.com/contributor/walter-c/",
   appleBooks: "https://books.apple.com/us/author/walt-m-chikwanha/id1831484115",
-  barnesAndNoble: "https://www.barnesandnoble.com/s/%22Stratedge%20Academy%20Authors%22?Ntk=P_key_Contributor_List&Ns=P_Sales_Rank&Ntx=mode+matchall",
+  barnesAndNoble: "https://www.barnesandnoble.com/search?q=chikwanha",
   teachaCourses: "https://teachainspire.com/instructor/waltcstratedge-co-zw/",
   sameBasisZim: "https://same-basis-edu-zim.lovable.app/"
 };
