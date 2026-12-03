@@ -68,7 +68,7 @@ export const PLATFORMS = [
   {
     name: "Nzwisiso",
     type: "HealthTech",
-    description: "Mental health decision support tool providing AI-powered diagnostic and treatment insights for practitioners.",
+    description: "Mental health documentation support; the clinician decides.",
     link: "https://Nzwisiso-v5.lovable.app"
   }
 ];
@@ -97,7 +97,7 @@ export const EXPERIENCE = [
     company: "Syllix-One / Stratedge Learning & Publishing",
     period: "Dec 2024 – Present",
     location: "Harare, Zimbabwe",
-    description: "Delivering AI platforms and digital transformation advisory. Built production-ready AI platforms including SameBasisZIM, KudzidzisAI, TandemLearn, Nzwisiso, StratedgeOS ERP, and LexAfrika AI.",
+    description: "Delivering AI platforms and digital transformation advisory. Built working prototypes including SameBasisZIM, KudzidzisAI, TandemLearn, Nzwisiso, StratedgeOS ERP, and LexAfrika AI.",
   },
   {
     title: "Originator & Developer",
