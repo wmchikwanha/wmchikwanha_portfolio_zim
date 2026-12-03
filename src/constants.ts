@@ -50,19 +50,19 @@ export const PLATFORMS = [
   {
     name: "SameBasisZIM",
     type: "Inclusive EduTech",
-    description: "An inclusive teaching decision-support tool for Zimbabwean classrooms. It evaluates the whole child—including disability, home language, culture, and strengths—to recommend a practical, tailored adjustment for your very next lesson.",
+    description: "Inclusive teaching decision support for mainstream Zimbabwean classrooms. It brings disability, home language, culture, wellbeing, strengths and curriculum into one view, then drafts a practical adjustment for the next lesson. The teacher reviews, edits or declines every suggestion.",
     link: "https://same-basis-edu-zim.lovable.app/"
   },
   {
     name: "KudzidzisAI",
     type: "Tertiary EduTech",
-    description: "Redesign tertiary assessments for the AI era. Transform questions into three defensible variants (AI-Assisted, Limited, Resistant) and generate formal Faculty AI Governance Logs.",
+    description: "A Zimbabwean higher-education assessment redesign workbench for the AI era. It turns an ordinary exam question into AI-Assisted, AI-Limited and AI-Resistant variants, then produces a timestamped Faculty AI Governance Log to document the redesign rationale and review trail.",
     link: "https://kudzidzis-ai.lovable.app"
   },
   {
     name: "TandemLearn",
     type: "Inclusive EdTech",
-    description: "AI literacy for deaf & neuro-divergent learners. Providing real-time speech-to-text and Sign Language overlays.",
+    description: "An assistive classroom prototype for deaf and hard-of-hearing, neurodivergent and multilingual learners. Teachers broadcast lessons while students receive live speech-to-text, shared lesson communication and sign-language or visual support. It is intended to complement—not replace—teachers, interpreters and individual learner support.",
     link: "https://tandemlearn-v6.lovable.app"
   },
   {
