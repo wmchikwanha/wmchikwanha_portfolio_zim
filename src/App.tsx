@@ -18,19 +18,21 @@ const FOCUS = [
 ];
 
 const EDUCATION = [
-  { degree: "Graduate Certificate of Counselling", school: "Monash University", year: "2023" },
-  { degree: "Master of Mental Health", school: "Southern Cross University", year: "2022" },
-  { degree: "Master of Education (eLearning)", school: "University of New England", year: "2018" },
+  { degree: "Graduate Certificate of Counselling", school: "Monash University", year: "2023", link: "https://www.myequals.net/sharelink/baab5500-aaaf-48a0-abee-05a1f84a890c/34dcfe82-4e6e-4af5-aba6-bf4d44ebe3ed" },
+  { degree: "Master of Mental Health", school: "Southern Cross University", year: "2022", link: "https://www.myequals.net/sharelink/c7b7e141-18d0-4755-9e4b-d8403228f95d/534c312e-8cfe-494c-92fa-29c3b5470e97" },
+  { degree: "Master of Education (eLearning)", school: "University of New England", year: "2018", link: "https://www.myequals.net/sharelink/80c873d0-9a8a-4fe0-b34e-0122319354d7/d6b5fb2b-af7e-4016-9a7b-cd71e484927d" },
   { degree: "Graduate Certificate of Tertiary Teaching", school: "Curtin University", year: "2015" },
   { degree: "BSc Economics", school: "University of Zimbabwe", year: "1995" },
 ];
 
 const CERTS = [
-  "Managing AI Projects · Johns Hopkins University",
-  "Trustworthy AI for Healthcare · Politecnico di Milano",
-  "AI for Education · Kennesaw State University",
-  "Ethics of AI · University of Helsinki",
-  "AI: Ethics & Societal Challenges · Lund University",
+  { title: "Managing AI Projects · Johns Hopkins University", link: "https://www.coursera.org/account/accomplishments/verify/RSHVTBJB1765" },
+  { title: "Trustworthy AI for Healthcare · Politecnico di Milano", link: "https://www.coursera.org/account/accomplishments/verify/6VMP5IKUA6CI" },
+  { title: "AI for Education · Kennesaw State University", link: "https://www.coursera.org/account/accomplishments/verify/1U2MLU1HWX84" },
+  { title: "Ethics of AI · University of Helsinki", link: "https://certificates.mooc.fi/validate/04ams26t69z5" },
+  { title: "AI: Ethics & Societal Challenges · Lund University", link: "https://www.coursera.org/account/accomplishments/verify/MWU1NWVFSXWP" },
+  { title: "Build & Execute an Organisational AI Strategy · Coursera Network", link: "https://www.coursera.org/account/accomplishments/verify/ZUO1CAV1L2LK" },
+  { title: "Elements of AI · MinnaLearn", link: "https://certificates.mooc.fi/validate/pz5ban78qcf" },
 ];
 
 const TOOLS = ["Claude", "OpenAI", "Gemini", "Google AI Studio", "Lovable", "React / TypeScript", "Supabase", "Offline-first PWAs", "Web Speech & WebRTC", "Instructional design", "Grant writing", "NVivo"];
@@ -227,7 +229,16 @@ export default function App() {
                 <ul className="mt-4 space-y-3">
                   {EDUCATION.map((d) => (
                     <li key={d.degree} className="flex justify-between gap-4 text-sm">
-                      <span><span className="font-medium">{d.degree}</span><br /><span className="text-paper/55">{d.school}</span></span>
+                      <span>
+                        {d.link ? (
+                          <a href={d.link} target="_blank" rel="noreferrer" className="font-medium underline decoration-paper/30 underline-offset-2 transition hover:text-sand hover:decoration-sand" aria-label={`View verification for ${d.degree}`}>
+                            {d.degree}
+                          </a>
+                        ) : (
+                          <span className="font-medium">{d.degree}</span>
+                        )}
+                        <br /><span className="text-paper/55">{d.school}</span>
+                      </span>
                       <span className="font-mono text-sand">{d.year}</span>
                     </li>
                   ))}
@@ -236,7 +247,13 @@ export default function App() {
               <div>
                 <h3 className="font-serif text-xl">Certifications</h3>
                 <ul className="mt-3 space-y-2 text-sm text-ink/70">
-                  {CERTS.map((c) => <li key={c}>{c}</li>)}
+                  {CERTS.map((c) => (
+                    <li key={c.title}>
+                      <a href={c.link} target="_blank" rel="noreferrer" className="underline decoration-ink/20 underline-offset-2 transition hover:text-clay hover:decoration-clay" aria-label={`View verification for ${c.title}`}>
+                        {c.title}
+                      </a>
+                    </li>
+                  ))}
                 </ul>
               </div>
               <div>
