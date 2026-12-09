@@ -69,7 +69,7 @@ export const PLATFORMS = [
     name: "Nzwisiso",
     type: "HealthTech",
     description: "A culturally aligned mental-health documentation-support prototype for Zimbabwean and Southern African contexts. It explores how presenting concerns, screening information, culturally specific expressions, and contextual notes can be organised into a clearer working record. It does not diagnose or prescribe: outputs are prompts for review, and the clinician remains responsible for interpretation and care decisions.",
-    link: "https://Nzwisiso-v5.lovable.app"
+    link: "https://nzwisiso-mh.ai.studio"
   }
 ];
 
