@@ -1,7 +1,7 @@
 import { motion } from "motion/react";
 import { useState, type ReactNode } from "react";
-import { ArrowUpRight, Mail, Phone, MapPin, Menu, X, BookOpen, HeartPulse, GraduationCap, ShieldCheck } from "lucide-react";
-import { PERSONAL_INFO, LINKS, HERO_IMAGE, PLATFORMS, BOOKS, EXPERIENCE } from "./constants";
+import { ArrowUpRight, Mail, Phone, MapPin, Menu, X, HeartPulse, GraduationCap, ShieldCheck } from "lucide-react";
+import { PERSONAL_INFO, LINKS, HERO_IMAGE, PLATFORMS, EXPERIENCE } from "./constants";
 
 const NAV = [
   ["Work", "#work"],
@@ -121,8 +121,8 @@ export default function App() {
                 Google Scholar
               </a>
             </div>
-            <dl className="mt-10 grid max-w-md grid-cols-3 gap-4 border-t border-ink/10 pt-6">
-              {[["6+", "AI platforms"], ["25+", "published guides"], ["15 yrs", "education & health"]].map(([n, l]) => (
+            <dl className="mt-10 grid max-w-md grid-cols-2 gap-4 border-t border-ink/10 pt-6">
+              {[['6+', 'AI platforms'], ['15 yrs', 'education & health']].map(([n, l]) => (
                 <div key={l}>
                   <dt className="font-serif text-3xl font-semibold text-clay">{n}</dt>
                   <dd className="text-xs uppercase tracking-wider text-ink/55">{l}</dd>
@@ -188,9 +188,9 @@ export default function App() {
           <div className="mx-auto grid max-w-6xl gap-10 px-5 md:grid-cols-[1fr_1.6fr]">
             <div>
               <Label n="03">Publications</Label>
-              <h2 className="mt-4 font-serif text-3xl sm:text-4xl">The AI Companion series</h2>
+              <h2 className="mt-4 font-serif text-3xl sm:text-4xl">Globally published books</h2>
               <p className="mt-4 text-ink/70">
-                Plain-language AI guides for the people doing the work: teachers, nurses, allied health and social workers, engineers, tradespeople, executives and parents across Zimbabwe and South Africa.
+                Practical AI guides published internationally, with the main access points below.
               </p>
               <div className="mt-6 flex flex-wrap gap-2">
                 {STORES.map(([l, h]) => (
@@ -198,13 +198,11 @@ export default function App() {
                 ))}
               </div>
             </div>
-            <ul className="grid gap-x-6 sm:grid-cols-2">
-              {BOOKS.map((b) => (
-                <li key={b} className="flex gap-3 border-b border-ink/10 py-3 text-sm leading-snug">
-                  <BookOpen size={16} className="mt-0.5 shrink-0 text-clay" />{b}
-                </li>
-              ))}
-            </ul>
+            <div className="flex items-center justify-center rounded-2xl border border-ink/10 bg-paper/60 p-8 text-center">
+              <p className="max-w-sm font-serif text-xl leading-relaxed text-ink/70">
+                Explore the catalogue through the platforms listed here.
+              </p>
+            </div>
           </div>
         </section>
 
