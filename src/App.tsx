@@ -55,7 +55,6 @@ const RESEARCH_OUTPUTS = [
     description: "A design posture for community mental-health decision support in Zimbabwean primary care. The canonical preprint was deposited on 20 September 2026 on BAOBAB (WACREN), with Zenodo and AfricArXiv records for discovery and verification.",
     links: [
       ["Zenodo", "https://doi.org/10.5281/zenodo.24794757"],
-      ["BAOBAB canonical preprint", "https://hdl.handle.net/123456789/11392"],
       ["BAOBAB ARK", "https://n2t.net/ark:/50962/bb67854h9f737jgd"],
     ],
   },
