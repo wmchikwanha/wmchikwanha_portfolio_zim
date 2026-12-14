@@ -6,6 +6,7 @@ import { PERSONAL_INFO, LINKS, HERO_IMAGE, PLATFORMS, EXPERIENCE } from "./const
 const NAV = [
   ["Work", "#work"],
   ["Platforms", "#platforms"],
+  ["Research", "#research"],
   ["Publications", "#publications"],
   ["Experience", "#experience"],
   ["Contact", "#contact"],
@@ -44,6 +45,27 @@ const STORES = [
   ["African Books Collective", LINKS.africanBooksCollective],
   ["Snapplify", LINKS.snapplifyStore],
   ["Teach!", LINKS.teachaCourses],
+];
+
+const RESEARCH_OUTPUTS = [
+  {
+    type: "Working Paper · Stratedge Working Paper WP 2026-05",
+    title: "Nzwisiso: a design posture for community mental health decision support in Zimbabwean primary care",
+    date: "2026-12-03",
+    description: "A design posture for community mental-health decision support in Zimbabwean primary care. The canonical preprint was deposited on 20 September 2026 on BAOBAB (WACREN), with Zenodo and AfricArXiv records for discovery and verification.",
+    links: [
+      ["Zenodo", "https://doi.org/10.5281/zenodo.24794757"],
+      ["BAOBAB canonical preprint", "https://hdl.handle.net/123456789/11392"],
+      ["BAOBAB ARK", "https://n2t.net/ark:/50962/bb67854h9f737jgd"],
+    ],
+  },
+  {
+    type: "Working Paper · Zenodo",
+    title: "Seeing the thinking, not just the product: design of KudzidzisAI, a teacher-controlled tool for redesigning school-based project assessment in the generative AI era in Zimbabwe",
+    date: "2026-10-20",
+    description: "Examines teacher-controlled assessment redesign for Zimbabwean schools, with attention to process evidence, generative-AI-era project work and teacher judgement.",
+    links: [["View on Zenodo", "https://doi.org/10.5281/zenodo.23601136"]],
+  },
 ];
 
 const EMAILS = ["wmchikwanha@gmail.com", "service@syllix-one.com"];
@@ -183,11 +205,41 @@ export default function App() {
           </div>
         </section>
 
+        {/* Research outputs */}
+        <section id="research" className="scroll-mt-20 border-y border-ink/10 bg-paper py-14 md:py-20">
+          <div className="mx-auto max-w-6xl px-5">
+            <Label n="03">Research outputs</Label>
+            <div className="mt-4 flex flex-wrap items-end justify-between gap-4">
+              <h2 className="font-serif text-3xl sm:text-4xl">Open research behind the platforms.</h2>
+              <p className="max-w-sm text-sm text-ink/60">Working papers and canonical records for verification.</p>
+            </div>
+            <div className="mt-9 grid gap-5 md:grid-cols-2">
+              {RESEARCH_OUTPUTS.map((output) => (
+                <article key={output.title} className="rounded-2xl border border-ink/10 bg-white p-6">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <span className="rounded-full bg-sand/40 px-2.5 py-1 text-[11px] font-medium uppercase tracking-wider text-ink/70">{output.type}</span>
+                    <span className="text-xs text-ink/50">{output.date}</span>
+                  </div>
+                  <h3 className="mt-4 text-xl font-semibold leading-tight">{output.title}</h3>
+                  <p className="mt-3 text-sm leading-relaxed text-ink/65">{output.description}</p>
+                  <div className="mt-5 flex flex-wrap gap-2">
+                    {output.links.map(([label, href]) => (
+                      <a key={href} href={href} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 rounded-full border border-ink/20 px-3 py-1.5 text-xs font-medium transition hover:border-clay hover:text-clay">
+                        {label} <ArrowUpRight size={12} />
+                      </a>
+                    ))}
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* Publications */}
         <section id="publications" className="scroll-mt-20 border-y border-ink/10 bg-sand/25 py-14 md:py-20">
           <div className="mx-auto grid max-w-6xl gap-10 px-5 md:grid-cols-[1fr_1.6fr]">
             <div>
-              <Label n="03">Publications</Label>
+              <Label n="04">Publications</Label>
               <h2 className="mt-4 font-serif text-3xl sm:text-4xl">Globally published books</h2>
               <p className="mt-4 text-ink/70">
                 Practical AI guides published internationally, with the main access points below.
@@ -208,7 +260,7 @@ export default function App() {
 
         {/* Experience */}
         <section id="experience" className="mx-auto max-w-6xl scroll-mt-20 px-5 py-14 md:py-20">
-          <Label n="04">Experience</Label>
+          <Label n="05">Experience</Label>
           <h2 className="mt-4 font-serif text-3xl sm:text-4xl">Classrooms, clinics and code.</h2>
           <div className="mt-9 grid gap-10 lg:grid-cols-[1.6fr_1fr]">
             <ol className="relative border-l border-ink/15">
@@ -268,7 +320,7 @@ export default function App() {
         <section id="contact" className="scroll-mt-20 bg-clay py-14 text-paper md:py-20">
           <div className="mx-auto grid max-w-6xl gap-10 px-5 md:grid-cols-2">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-paper/70">05 · Contact</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-paper/70">06 · Contact</p>
               <h2 className="mt-4 font-serif text-3xl leading-tight sm:text-5xl">Have a bottleneck worth solving?</h2>
               <p className="mt-4 max-w-md text-paper/80">Schools, clinics, NGOs and researchers: tell me what's stuck and I'll come back with a practical blueprint.</p>
             </div>
