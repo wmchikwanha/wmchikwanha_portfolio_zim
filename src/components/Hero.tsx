@@ -103,17 +103,7 @@ export default function Hero() {
               >
                 LinkedIn
               </a>
-              <a 
-                href={LINKS.orcid} 
-                target="_blank" 
-                rel="noreferrer"
-                title="ORCID Researcher iD"
-                className="px-4 py-3.5 md:py-4 border border-[#a6ce39]/60 bg-[#a6ce39]/10 text-ivory hover:bg-[#a6ce39]/20 transition-all text-xs font-bold uppercase tracking-widest text-center flex items-center gap-1.5"
-              >
-                <span className="w-2 h-2 rounded-full bg-[#a6ce39] inline-block"></span>
-                ORCID
-              </a>
-              <a 
+                            <a 
                 href={LINKS.syllixOne} 
                 target="_blank" 
                 rel="noreferrer"

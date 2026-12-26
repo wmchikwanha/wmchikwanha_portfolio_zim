@@ -12,8 +12,6 @@ export const PERSONAL_INFO = {
   location: "Harare, Zimbabwe",
   tagline: "Consultant • Author • AI Strategist • Founder",
   bio: "Pioneering AI literacy and digital solutions through strategic consulting. Architect of Syllix-One and Stratedge Publishing, bridging the gap between emerging technology and neuro-divergent inclusivity.",
-  orcid: "https://orcid.org/0000-0002-1822-2168",
-  orcidId: "0000-0002-1822-2168",
   heroSubheadline: "I develop borderless, digital interventions that bypass institutional barriers to deliver better, faster, and safer outcomes in EdTech and health technology, deploying lean, bespoke frameworks to equalise access for neurodiverse learners and assist in clinical decision-making professionals.",
   heroHeadline: {
     line1: "STRATEGIC.",
@@ -24,7 +22,6 @@ export const PERSONAL_INFO = {
 
 export const LINKS = {
   linkedin: "https://www.linkedin.com/in/walter-c-0731bb209/",
-  orcid: "https://orcid.org/0000-0002-1822-2168",
   syllixOne: "https://www.syllix-one.com",
   stratedgeLearn: "https://www.stratedgelearn.site",
   stratedgeWorks: "https://sites.google.com/view/stratedgelearn/published-works",

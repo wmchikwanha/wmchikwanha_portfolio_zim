@@ -56,21 +56,7 @@ export default function About() {
               <h4 className="text-gold font-bold text-3xl mb-1">6+</h4>
               <p className="text-xs uppercase tracking-widest opacity-60">AI Platforms Built</p>
             </div>
-            <div className="col-span-2 sm:col-span-1">
-              <a 
-                href={LINKS.orcid}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex flex-col group p-2.5 rounded-lg border border-[#a6ce39]/30 bg-[#a6ce39]/5 hover:bg-[#a6ce39]/15 hover:border-[#a6ce39]/60 transition-all"
-              >
-                <span className="text-[10px] uppercase font-bold tracking-widest text-[#a6ce39] flex items-center gap-1.5 mb-1">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#a6ce39]"></span>
-                  ORCID Profile ↗
-                </span>
-                <span className="text-xs font-mono text-ivory/80 group-hover:text-gold transition-colors">{PERSONAL_INFO.orcidId}</span>
-              </a>
-            </div>
-          </div>
+                      </div>
         </motion.div>
       </div>
     </div>

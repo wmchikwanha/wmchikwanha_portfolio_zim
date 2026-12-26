@@ -109,10 +109,7 @@ export default function App() {
               <a href="#platforms" className="inline-flex items-center gap-2 rounded-full bg-ink px-5 py-3 text-sm font-medium text-paper transition hover:bg-clay">
                 See the platforms <ArrowUpRight size={16} />
               </a>
-              <a href={LINKS.orcid} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-ink/20 px-5 py-3 text-sm font-medium transition hover:border-clay hover:text-clay">
-                ORCID {PERSONAL_INFO.orcidId}
-              </a>
-            </div>
+                          </div>
             <dl className="mt-10 grid max-w-md grid-cols-3 gap-4 border-t border-ink/10 pt-6">
               {[["6+", "AI platforms"], ["25+", "published guides"], ["15 yrs", "education & health"]].map(([n, l]) => (
                 <div key={l}>
@@ -267,7 +264,7 @@ export default function App() {
         <div className="flex flex-wrap gap-5">
           <a href={LINKS.syllixOne} target="_blank" rel="noreferrer" className="hover:text-clay">Syllix-One</a>
           <a href={LINKS.stratedgeLearn} target="_blank" rel="noreferrer" className="hover:text-clay">Stratedge</a>
-          <a href={LINKS.orcid} target="_blank" rel="noreferrer" className="hover:text-clay">ORCID</a>
+          
           <a href="https://github.com/wmchikwanha" target="_blank" rel="noreferrer" className="hover:text-clay">GitHub</a>
         </div>
       </footer>
