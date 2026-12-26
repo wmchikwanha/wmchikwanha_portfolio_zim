@@ -12,8 +12,6 @@ export const PERSONAL_INFO = {
   location: "Harare, Zimbabwe",
   tagline: "Consultant • Author • AI Strategist • Founder",
   bio: "Pioneering AI literacy and digital solutions through strategic consulting. Architect of Syllix-One and Stratedge Publishing, bridging the gap between emerging technology and neuro-divergent inclusivity.",
-  orcid: "https://orcid.org/0000-0002-1822-2168",
-  orcidId: "0000-0002-1822-2168",
   heroSubheadline: "I develop borderless, digital interventions that bypass institutional barriers to deliver better, faster, and safer outcomes in EdTech and health technology, deploying lean, bespoke frameworks to equalise access for neurodiverse learners and assist in clinical decision-making professionals.",
   heroHeadline: {
     line1: "STRATEGIC.",
@@ -24,8 +22,6 @@ export const PERSONAL_INFO = {
 
 export const LINKS = {
   linkedin: "https://www.linkedin.com/in/walter-c-0731bb209/",
-  orcid: "https://orcid.org/0000-0002-1822-2168",
-  googleScholar: "https://scholar.google.com/citations?user=1QdNLCEAAAAJ&hl=en",
   syllixOne: "https://www.syllix-one.com",
   stratedgeLearn: "https://www.stratedgelearn.site",
   stratedgeWorks: "https://sites.google.com/view/stratedgelearn/published-works",
@@ -33,7 +29,7 @@ export const LINKS = {
   snapplifyStore: "https://shop.snapplify.com/search?term=STRATEDGE",
   africanBooksCollective: "https://africanbookscollective.com/contributor/walter-c/",
   appleBooks: "https://books.apple.com/us/author/walt-m-chikwanha/id1831484115",
-  barnesAndNoble: "https://www.barnesandnoble.com/search?q=chikwanha",
+  barnesAndNoble: "https://www.barnesandnoble.com/s/%22Stratedge%20Academy%20Authors%22?Ntk=P_key_Contributor_List&Ns=P_Sales_Rank&Ntx=mode+matchall",
   teachaCourses: "https://teachainspire.com/instructor/waltcstratedge-co-zw/",
   sameBasisZim: "https://same-basis-edu-zim.lovable.app/"
 };
@@ -50,26 +46,38 @@ export const PLATFORMS = [
   {
     name: "SameBasisZIM",
     type: "Inclusive EduTech",
-    description: "Inclusive teaching decision support for mainstream Zimbabwean classrooms. It brings disability, home language, culture, wellbeing, strengths and curriculum into one view, then drafts a practical adjustment for the next lesson. The teacher reviews, edits or declines every suggestion.",
+    description: "An inclusive teaching decision-support tool for Zimbabwean classrooms. It evaluates the whole child—including disability, home language, culture, and strengths—to recommend a practical, tailored adjustment for your very next lesson.",
     link: "https://same-basis-edu-zim.lovable.app/"
   },
   {
     name: "KudzidzisAI",
     type: "Tertiary EduTech",
-    description: "A Zimbabwean higher-education assessment redesign workbench for the AI era. It turns an ordinary exam question into AI-Assisted, AI-Limited and AI-Resistant variants, then produces a timestamped Faculty AI Governance Log to document the redesign rationale and review trail.",
-    link: "https://kudzidzis-ai.lovable.app"
+    description: "Redesign tertiary assessments for the AI era. Transform questions into three defensible variants (AI-Assisted, Limited, Resistant) and generate formal Faculty AI Governance Logs.",
+    link: "https://ai-exam-adapt.lovable.app"
   },
   {
     name: "TandemLearn",
     type: "Inclusive EdTech",
-    description: "An assistive classroom prototype for deaf and hard-of-hearing, neurodivergent and multilingual learners. Teachers broadcast lessons while students receive live speech-to-text, shared lesson communication and sign-language or visual support. It is intended to complement—not replace—teachers, interpreters and individual learner support.",
+    description: "AI literacy for deaf & neuro-divergent learners. Providing real-time speech-to-text and Sign Language overlays.",
     link: "https://tandemlearn-v6.lovable.app"
   },
   {
     name: "Nzwisiso",
     type: "HealthTech",
-    description: "A culturally aligned mental-health documentation-support prototype for Zimbabwean and Southern African contexts. It explores how presenting concerns, screening information, culturally specific expressions, and contextual notes can be organised into a clearer working record. It does not diagnose or prescribe: outputs are prompts for review, and the clinician remains responsible for interpretation and care decisions.",
-    link: "https://nzwisiso-mh.ai.studio"
+    description: "Mental health decision support tool providing AI-powered diagnostic and treatment insights for practitioners.",
+    link: "https://Nzwisiso-v5.lovable.app"
+  },
+  {
+    name: "StratedgeOS ERP",
+    type: "Enterprise Resource Planning",
+    description: "An all-in-one ERP delivering enterprise-grade functionality that unifies CRM, finance, HR, procurement, project operations, and analytics.",
+    link: "https://erp-os-project.lovable.app"
+  },
+  {
+    name: "LexAfrika AI",
+    type: "LegalTech",
+    description: "Legal intelligence tool turning statute, customary law and regional human-rights instruments into actionable, verifiable guidance for African citizens.",
+    link: "https://lexafrika-legal-ie.lovable.app"
   }
 ];
 
@@ -97,7 +105,7 @@ export const EXPERIENCE = [
     company: "Syllix-One / Stratedge Learning & Publishing",
     period: "Dec 2024 – Present",
     location: "Harare, Zimbabwe",
-    description: "Delivering AI platforms and digital transformation advisory. Built working prototypes including SameBasisZIM, KudzidzisAI, TandemLearn, Nzwisiso, StratedgeOS ERP, and LexAfrika AI.",
+    description: "Delivering AI platforms and digital transformation advisory. Built production-ready AI platforms including SameBasisZIM, KudzidzisAI, TandemLearn, Nzwisiso, StratedgeOS ERP, and LexAfrika AI.",
   },
   {
     title: "Originator & Developer",

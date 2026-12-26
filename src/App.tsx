@@ -1,12 +1,11 @@
 import { motion } from "motion/react";
 import { useState, type ReactNode } from "react";
-import { ArrowUpRight, Mail, Phone, MapPin, Menu, X, HeartPulse, GraduationCap, ShieldCheck } from "lucide-react";
-import { PERSONAL_INFO, LINKS, HERO_IMAGE, PLATFORMS, EXPERIENCE } from "./constants";
+import { ArrowUpRight, Mail, Phone, MapPin, Menu, X, BookOpen, HeartPulse, GraduationCap, ShieldCheck } from "lucide-react";
+import { PERSONAL_INFO, LINKS, HERO_IMAGE, PLATFORMS, BOOKS, EXPERIENCE } from "./constants";
 
 const NAV = [
   ["Work", "#work"],
   ["Platforms", "#platforms"],
-  ["Research", "#research"],
   ["Publications", "#publications"],
   ["Experience", "#experience"],
   ["Contact", "#contact"],
@@ -19,21 +18,17 @@ const FOCUS = [
 ];
 
 const EDUCATION = [
-  { degree: "Graduate Certificate of Counselling", school: "Monash University", year: "2023", link: "https://www.myequals.net/sharelink/baab5500-aaaf-48a0-abee-05a1f84a890c/34dcfe82-4e6e-4af5-aba6-bf4d44ebe3ed" },
-  { degree: "Master of Mental Health", school: "Southern Cross University", year: "2022", link: "https://www.myequals.net/sharelink/c7b7e141-18d0-4755-9e4b-d8403228f95d/534c312e-8cfe-494c-92fa-29c3b5470e97" },
-  { degree: "Master of Education (eLearning)", school: "University of New England", year: "2018", link: "https://www.myequals.net/sharelink/80c873d0-9a8a-4fe0-b34e-0122319354d7/d6b5fb2b-af7e-4016-9a7b-cd71e484927d" },
-  { degree: "Graduate Certificate of Tertiary Teaching", school: "Curtin University", year: "2015" },
+  { degree: "Graduate Certificate of Counselling", school: "Monash University", year: "2023" },
+  { degree: "Master of Mental Health", school: "Southern Cross University", year: "2022" },
+  { degree: "Master of Education (eLearning)", school: "University of New England", year: "2018" },
   { degree: "BSc Economics", school: "University of Zimbabwe", year: "1995" },
 ];
 
 const CERTS = [
-  { title: "Managing AI Projects · Johns Hopkins University", link: "https://www.coursera.org/account/accomplishments/verify/RSHVTBJB1765" },
-  { title: "Trustworthy AI for Healthcare · Politecnico di Milano", link: "https://www.coursera.org/account/accomplishments/verify/6VMP5IKUA6CI" },
-  { title: "AI for Education · Kennesaw State University", link: "https://www.coursera.org/account/accomplishments/verify/1U2MLU1HWX84" },
-  { title: "Ethics of AI · University of Helsinki", link: "https://certificates.mooc.fi/validate/04ams26t69z5" },
-  { title: "AI: Ethics & Societal Challenges · Lund University", link: "https://www.coursera.org/account/accomplishments/verify/MWU1NWVFSXWP" },
-  { title: "Build & Execute an Organisational AI Strategy · Coursera Network", link: "https://www.coursera.org/account/accomplishments/verify/ZUO1CAV1L2LK" },
-  { title: "Elements of AI · MinnaLearn", link: "https://certificates.mooc.fi/validate/pz5ban78qcf" },
+  "Managing AI Projects · Johns Hopkins University",
+  "Trustworthy AI for Healthcare · Politecnico di Milano",
+  "AI for Education · Kennesaw State University",
+  "Ethics of AI · University of Helsinki",
 ];
 
 const TOOLS = ["Claude", "OpenAI", "Gemini", "Google AI Studio", "Lovable", "React / TypeScript", "Supabase", "Offline-first PWAs", "Web Speech & WebRTC", "Instructional design", "Grant writing", "NVivo"];
@@ -44,27 +39,6 @@ const STORES = [
   ["Barnes & Noble", LINKS.barnesAndNoble],
   ["African Books Collective", LINKS.africanBooksCollective],
   ["Snapplify", LINKS.snapplifyStore],
-  ["Teach!", LINKS.teachaCourses],
-];
-
-const RESEARCH_OUTPUTS = [
-  {
-    type: "Working Paper · Stratedge Working Paper WP 2026-05",
-    title: "Nzwisiso: a design posture for community mental health decision support in Zimbabwean primary care",
-    date: "2026-12-03",
-    description: "A design posture for community mental-health decision support in Zimbabwean primary care. The canonical preprint was deposited on 20 September 2026 on BAOBAB (WACREN), with Zenodo and AfricArXiv records for discovery and verification.",
-    links: [
-      ["Zenodo", "https://doi.org/10.5281/zenodo.24794757"],
-      ["BAOBAB ARK", "https://n2t.net/ark:/50962/bb67854h9f737jgd"],
-    ],
-  },
-  {
-    type: "Working Paper · Zenodo",
-    title: "Seeing the thinking, not just the product: design of KudzidzisAI, a teacher-controlled tool for redesigning school-based project assessment in the generative AI era in Zimbabwe",
-    date: "2026-10-20",
-    description: "Examines teacher-controlled assessment redesign for Zimbabwean schools, with attention to process evidence, generative-AI-era project work and teacher judgement.",
-    links: [["View on Zenodo", "https://doi.org/10.5281/zenodo.23601136"]],
-  },
 ];
 
 const EMAILS = ["wmchikwanha@gmail.com", "service@syllix-one.com"];
@@ -129,21 +103,15 @@ export default function App() {
               AI that meets people <em className="text-clay">where they are.</em>
             </h1>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-ink/70">
-              I design lean, human-in-the-loop AI tools for education and health in Africa, built for neurodiverse learners, under-resourced classrooms and busy clinicians.
+              I design lean, human-in-the-loop AI tools for education and health in Africa and Australia, built for neurodiverse learners, under-resourced classrooms and busy clinicians.
             </p>
-            <div className="mt-7 flex flex-nowrap items-center gap-2 sm:gap-3">
-              <a href="#platforms" className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-ink px-3 py-2.5 text-xs font-medium text-paper transition hover:bg-clay sm:gap-2 sm:px-5 sm:py-3 sm:text-sm">
-                See the platforms <ArrowUpRight size={14} />
+            <div className="mt-7 flex flex-wrap gap-3">
+              <a href="#platforms" className="inline-flex items-center gap-2 rounded-full bg-ink px-5 py-3 text-sm font-medium text-paper transition hover:bg-clay">
+                See the platforms <ArrowUpRight size={16} />
               </a>
-              <a href={LINKS.orcid} target="_blank" rel="noreferrer" className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-full border border-ink/20 px-3 py-2.5 text-xs font-medium transition hover:border-clay hover:text-clay sm:px-5 sm:py-3 sm:text-sm">
-                ORCID<span className="hidden sm:inline"> {PERSONAL_INFO.orcidId}</span>
-              </a>
-              <a href={LINKS.googleScholar} target="_blank" rel="noreferrer" className="inline-flex shrink-0 items-center whitespace-nowrap rounded-full border border-ink/20 px-3 py-2.5 text-xs font-medium transition hover:border-clay hover:text-clay sm:px-5 sm:py-3 sm:text-sm">
-                Google Scholar
-              </a>
-            </div>
-            <dl className="mt-10 grid max-w-md grid-cols-2 gap-4 border-t border-ink/10 pt-6">
-              {[['6+', 'AI platforms'], ['15 yrs', 'education & health']].map(([n, l]) => (
+                          </div>
+            <dl className="mt-10 grid max-w-md grid-cols-3 gap-4 border-t border-ink/10 pt-6">
+              {[["6+", "AI platforms"], ["25+", "published guides"], ["15 yrs", "education & health"]].map(([n, l]) => (
                 <div key={l}>
                   <dt className="font-serif text-3xl font-semibold text-clay">{n}</dt>
                   <dd className="text-xs uppercase tracking-wider text-ink/55">{l}</dd>
@@ -189,7 +157,7 @@ export default function App() {
             <h2 className="font-serif text-3xl sm:text-4xl">Working prototypes, not slide decks.</h2>
             <p className="max-w-sm text-sm text-ink/60">Each one is live. Open it and try it.</p>
           </div>
-          <div className="mt-9 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-9 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {PLATFORMS.map((p) => (
               <motion.a {...fade} key={p.name} href={p.link} target="_blank" rel="noreferrer"
                 className="group flex flex-col rounded-2xl border border-ink/10 bg-white p-6 transition hover:-translate-y-1 hover:border-clay/40 hover:shadow-lg">
@@ -204,44 +172,14 @@ export default function App() {
           </div>
         </section>
 
-        {/* Research outputs */}
-        <section id="research" className="scroll-mt-20 border-y border-ink/10 bg-paper py-14 md:py-20">
-          <div className="mx-auto max-w-6xl px-5">
-            <Label n="03">Research outputs</Label>
-            <div className="mt-4 flex flex-wrap items-end justify-between gap-4">
-              <h2 className="font-serif text-3xl sm:text-4xl">Open research behind the platforms.</h2>
-              <p className="max-w-sm text-sm text-ink/60">Working papers and canonical records for verification.</p>
-            </div>
-            <div className="mt-9 grid gap-5 md:grid-cols-2">
-              {RESEARCH_OUTPUTS.map((output) => (
-                <article key={output.title} className="rounded-2xl border border-ink/10 bg-white p-6">
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span className="rounded-full bg-sand/40 px-2.5 py-1 text-[11px] font-medium uppercase tracking-wider text-ink/70">{output.type}</span>
-                    <span className="text-xs text-ink/50">{output.date}</span>
-                  </div>
-                  <h3 className="mt-4 text-xl font-semibold leading-tight">{output.title}</h3>
-                  <p className="mt-3 text-sm leading-relaxed text-ink/65">{output.description}</p>
-                  <div className="mt-5 flex flex-wrap gap-2">
-                    {output.links.map(([label, href]) => (
-                      <a key={href} href={href} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 rounded-full border border-ink/20 px-3 py-1.5 text-xs font-medium transition hover:border-clay hover:text-clay">
-                        {label} <ArrowUpRight size={12} />
-                      </a>
-                    ))}
-                  </div>
-                </article>
-              ))}
-            </div>
-          </div>
-        </section>
-
         {/* Publications */}
         <section id="publications" className="scroll-mt-20 border-y border-ink/10 bg-sand/25 py-14 md:py-20">
           <div className="mx-auto grid max-w-6xl gap-10 px-5 md:grid-cols-[1fr_1.6fr]">
             <div>
-              <Label n="04">Publications</Label>
-              <h2 className="mt-4 font-serif text-3xl sm:text-4xl">Globally published books</h2>
+              <Label n="03">Publications</Label>
+              <h2 className="mt-4 font-serif text-3xl sm:text-4xl">The AI Companion series</h2>
               <p className="mt-4 text-ink/70">
-                Practical AI guides published internationally, with the main access points below.
+                Plain-language AI guides for the people doing the work: teachers, nurses, allied health and social workers, engineers, tradespeople, executives and parents across Zimbabwe and South Africa.
               </p>
               <div className="mt-6 flex flex-wrap gap-2">
                 {STORES.map(([l, h]) => (
@@ -249,17 +187,19 @@ export default function App() {
                 ))}
               </div>
             </div>
-            <div className="flex items-center justify-center rounded-2xl border border-ink/10 bg-paper/60 p-8 text-center">
-              <p className="max-w-sm font-serif text-xl leading-relaxed text-ink/70">
-                Explore the catalogue through the platforms listed here.
-              </p>
-            </div>
+            <ul className="grid gap-x-6 sm:grid-cols-2">
+              {BOOKS.map((b) => (
+                <li key={b} className="flex gap-3 border-b border-ink/10 py-3 text-sm leading-snug">
+                  <BookOpen size={16} className="mt-0.5 shrink-0 text-clay" />{b}
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 
         {/* Experience */}
         <section id="experience" className="mx-auto max-w-6xl scroll-mt-20 px-5 py-14 md:py-20">
-          <Label n="05">Experience</Label>
+          <Label n="04">Experience</Label>
           <h2 className="mt-4 font-serif text-3xl sm:text-4xl">Classrooms, clinics and code.</h2>
           <div className="mt-9 grid gap-10 lg:grid-cols-[1.6fr_1fr]">
             <ol className="relative border-l border-ink/15">
@@ -278,16 +218,7 @@ export default function App() {
                 <ul className="mt-4 space-y-3">
                   {EDUCATION.map((d) => (
                     <li key={d.degree} className="flex justify-between gap-4 text-sm">
-                      <span>
-                        {d.link ? (
-                          <a href={d.link} target="_blank" rel="noreferrer" className="font-medium underline decoration-paper/30 underline-offset-2 transition hover:text-sand hover:decoration-sand" aria-label={`View verification for ${d.degree}`}>
-                            {d.degree}
-                          </a>
-                        ) : (
-                          <span className="font-medium">{d.degree}</span>
-                        )}
-                        <br /><span className="text-paper/55">{d.school}</span>
-                      </span>
+                      <span><span className="font-medium">{d.degree}</span><br /><span className="text-paper/55">{d.school}</span></span>
                       <span className="font-mono text-sand">{d.year}</span>
                     </li>
                   ))}
@@ -296,13 +227,7 @@ export default function App() {
               <div>
                 <h3 className="font-serif text-xl">Certifications</h3>
                 <ul className="mt-3 space-y-2 text-sm text-ink/70">
-                  {CERTS.map((c) => (
-                    <li key={c.title}>
-                      <a href={c.link} target="_blank" rel="noreferrer" className="underline decoration-ink/20 underline-offset-2 transition hover:text-clay hover:decoration-clay" aria-label={`View verification for ${c.title}`}>
-                        {c.title}
-                      </a>
-                    </li>
-                  ))}
+                  {CERTS.map((c) => <li key={c}>{c}</li>)}
                 </ul>
               </div>
               <div>
@@ -319,7 +244,7 @@ export default function App() {
         <section id="contact" className="scroll-mt-20 bg-clay py-14 text-paper md:py-20">
           <div className="mx-auto grid max-w-6xl gap-10 px-5 md:grid-cols-2">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-paper/70">06 · Contact</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-paper/70">05 · Contact</p>
               <h2 className="mt-4 font-serif text-3xl leading-tight sm:text-5xl">Have a bottleneck worth solving?</h2>
               <p className="mt-4 max-w-md text-paper/80">Schools, clinics, NGOs and researchers: tell me what's stuck and I'll come back with a practical blueprint.</p>
             </div>
@@ -328,7 +253,7 @@ export default function App() {
                 <a key={e} href={`mailto:${e}`} className="flex items-center gap-3 rounded-xl bg-paper/10 px-4 py-3 transition hover:bg-paper/20"><Mail size={18} />{e}</a>
               ))}
               <a href={`tel:${PERSONAL_INFO.phone.replace(/\s/g, "")}`} className="flex items-center gap-3 rounded-xl bg-paper/10 px-4 py-3 transition hover:bg-paper/20"><Phone size={18} />{PERSONAL_INFO.phone}</a>
-              <p className="flex items-center gap-3 px-4 py-2 text-paper/80"><MapPin size={18} />{PERSONAL_INFO.location} · working across Africa</p>
+              <p className="flex items-center gap-3 px-4 py-2 text-paper/80"><MapPin size={18} />{PERSONAL_INFO.location} · working across Africa & Australia</p>
             </div>
           </div>
         </section>
@@ -339,8 +264,7 @@ export default function App() {
         <div className="flex flex-wrap gap-5">
           <a href={LINKS.syllixOne} target="_blank" rel="noreferrer" className="hover:text-clay">Syllix-One</a>
           <a href={LINKS.stratedgeLearn} target="_blank" rel="noreferrer" className="hover:text-clay">Stratedge</a>
-          <a href={LINKS.orcid} target="_blank" rel="noreferrer" className="hover:text-clay">ORCID</a>
-          <a href={LINKS.googleScholar} target="_blank" rel="noreferrer" className="hover:text-clay">Google Scholar</a>
+          
           <a href="https://github.com/wmchikwanha" target="_blank" rel="noreferrer" className="hover:text-clay">GitHub</a>
         </div>
       </footer>
